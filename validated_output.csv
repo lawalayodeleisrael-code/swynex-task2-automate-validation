@@ -1,0 +1,5 @@
+invoice_id,item,quantity,unit_price,line_total,status
+INV-001,Laptop,2,450.50,901.00,VALID
+INV-002,Mouse,5,19.99,99.95,VALID
+INV-005,Cable,3,9.95,29.85,VALID
+INV-006,Desk,1,120.00,120.00,VALID
