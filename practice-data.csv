@@ -1,0 +1,7 @@
+invoice_id,item,quantity,unit_price
+INV-001,Laptop,2,450.50
+INV-002,Mouse,5,19.99
+INV-003,Keyboard,0,35.00
+INV-004,Monitor,-1,150.00
+INV-005,Cable,3,9.95
+INV-006,Desk,1,120.00
